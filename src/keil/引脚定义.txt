@@ -1,0 +1,4 @@
+板载的typec接电脑 
+板子的RX 接k210的TX  k210的RX可以不接，没用到
+GND接GND vcc接5v
+
